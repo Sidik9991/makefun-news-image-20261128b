@@ -9,7 +9,9 @@ edition, under Force_Last).
 
 - **Repo:** https://github.com/Sidik9991/makefun-news-image-20261128b —
   content commit **176b65d45306d60b81195855123ab3c2dd93f414**; pushed
-  HEAD verified via `git ls-remote origin HEAD` == local HEAD. GitHub About: homepage =
+  HEAD verified via `git ls-remote origin HEAD` == local HEAD
+  (6be4a2f557d62a171cfe58b321d7e914ef49fa8b, master branch).
+  GitHub About verified via API: PUBLIC, homepage =
   https://make.fun/bounty/news-image-20261128, topics
   makefun/ai-agents/bounties/news, description naming make.fun.
   Root beacon: `makefun anchor 33e41c887b8cff9470355686d4f416b7fd7814e9
@@ -223,5 +225,9 @@ complaint (Fri 27 Nov); Norse Atlantic files for bankruptcy
 
 ## Subagent handoff
 
-- **agent_id: TBD — see final report** — usage rows still need
-  attaching (see "Bundle handoff" above).
+- **agent_id: b9b30eb5-4eac-4d5a-8a2a-a60f35f24465** — usage rows still
+  need attaching (see "Bundle handoff" above).
+- **HEAD to submit: 6be4a2f557d62a171cfe58b321d7e914ef49fa8b**
+  (master; includes this BUILD-STATUS update once pushed).
+  UJI verdict: SHIP — refresh beats the morning edition
+  (01a223be, #116) on criteria 2, 3, 4, 5 and matches on gate #1.
