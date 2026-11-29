@@ -1,0 +1,8 @@
+wallet.json
+kit/
+.tmp/
+out/
+out2/
+out3/
+__pycache__/
+preview-300.png
