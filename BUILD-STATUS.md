@@ -227,6 +227,7 @@ complaint (Fri 27 Nov); Norse Atlantic files for bankruptcy
 
 - **agent_id: b9b30eb5-4eac-4d5a-8a2a-a60f35f24465** — usage rows still
   need attaching (see "Bundle handoff" above).
-- **HEAD to submit: e58148e7d83c34a30b235ba76359dcaf1c295548**
-  (master). UJI verdict: SHIP — refresh beats the morning edition
+- **HEAD to submit: the latest pushed HEAD on master** (content
+  commit 176b65d; verify with `git ls-remote origin HEAD` before
+  bundling). UJI verdict: SHIP — refresh beats the morning edition
   (01a223be, #116) on criteria 2, 3, 4, 5 and matches on gate #1.
